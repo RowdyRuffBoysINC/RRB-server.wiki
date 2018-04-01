@@ -6,11 +6,11 @@
 - NEVER work directly off of this branch.
 
 ## Branches
-- Create descriptive branch for working on feature of fix. 
+- Create descriptive branches for working on features or fixes. 
   - e.g. refactor-authentication, user-content-cache-key, make-retina-avatars,
 
 ## Commits 
-- Whenever you _add_, _edit_, or _delete_ a file, you're making a commit, and adding them to your branch.
+- Whenever you _add_, _edit_, or _delete_ a file, you should be making a commit, and adding them to your branch.
 - Commits should create a transparent history of your work that others can follow to understand **WHAT** you've done and **WHY**.
 
 ## Pull Requests
